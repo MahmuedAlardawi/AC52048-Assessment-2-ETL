@@ -1,0 +1,1 @@
+TRUNCATE TABLE fact_requests, dim_crawler RESTART IDENTITY;
