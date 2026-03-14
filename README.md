@@ -161,9 +161,3 @@ docker compose down -v
 ```
 
 > Note: Running `down -v` will delete the Airflow database including your saved connection and API key variable. You will need to re-add them.
-
----
-
-## Use of AI
-
-Throughout this project, Claude by Anthropic was used as an AI assistant to help with writing and debugging code, troubleshooting configuration issues, and improving various pipeline functions. All code was reviewed and tested manually, and all design decisions were made by the student.
